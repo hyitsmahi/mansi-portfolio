@@ -10,8 +10,12 @@ st.set_page_config(page_title=NAME, layout="centered")
 if os.path.exists("PHOTO.jpg"):
     st.image("PHOTO.jpg", width=180)
 
-st.title(f"Hi, I am {NAME}")
-st.write("Data Analyst | MIS Executive")
+st.markdown(f"""
+<div style="background:linear-gradient(90deg,#7B2CBF,#E0479E);padding:30px;border-radius:16px;text-align:center;">
+<h1 style="color:white;margin:0;">Hi, I am {NAME}</h1>
+<p style="color:white;font-size:20px;margin:0;">Data Analyst | MIS Executive</p>
+</div>
+""", unsafe_allow_html=True)
 
 if os.path.exists("resume2_website.pdf"):
     with open("resume2_website.pdf", "rb") as f:

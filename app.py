@@ -7,14 +7,14 @@ EMAIL = "mansi3sept1999@gmail.com"
 
 st.set_page_config(page_title=NAME, layout="centered")
 
-if os.path.exists("photo.jpg"):
-    st.image("photo.jpg", width=180)
+if os.path.exists("PHOTO.jpg"):
+    st.image("PHOTO.jpg", width=180)
 
 st.title(f"Hi, I am {NAME}")
 st.write("Data Analyst | MIS Executive")
 
-if os.path.exists("resume_website.pdf"):
-    with open("resume_website.pdf", "rb") as f:
+if os.path.exists("resume2_website.pdf"):
+    with open("resume2_website.pdf", "rb") as f:
         st.download_button("Download Resume", f, "Mansi_Resume.pdf")
 
 st.header("About Me")
